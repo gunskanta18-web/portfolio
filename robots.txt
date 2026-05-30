@@ -1,0 +1,25 @@
+# Block ALL crawlers — this site is private/limited release.
+# Visitors with the URL can still load any page; this just keeps the site
+# out of search engine indexes (Google, Bing, etc.) and AI scrapers.
+
+User-agent: *
+Disallow: /
+
+# Explicitly block well-known AI training crawlers
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /

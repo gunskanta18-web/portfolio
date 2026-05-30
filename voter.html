@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+  <title>VOTER — Kanta Yamamoto</title>
+  <meta name="description" content="VOTER — 自走型無人投票所。投票を、生活の延長線に。" />
+  <meta property="og:title" content="VOTER — Kanta Yamamoto" />
+  <meta property="og:description" content="自走型無人投票所。投票を、生活の延長線に。" />
+  <meta property="og:image" content="images/voter-spread.png" />
+  <meta property="og:type" content="article" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%230a0a0a'/%3E%3Ctext x='50' y='66' font-family='Fraunces, Georgia, serif' font-size='62' font-weight='400' text-anchor='middle' fill='%2330d5c8'%3EK%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ========== HERO ========== -->
+  <section id="main" class="hero reveal reveal-img">
+    <img src="images/voter-1.png" alt="VOTER — autonomous voting station" fetchpriority="high" />
+    <div class="hero__overlay"></div>
+
+    <nav class="hero__nav">
+      <a class="home" href="index.html">Home</a>
+      <a href="aima.html">← Prev: aima</a>
+      <a href="sierra.html">Next: SIERRA →</a>
+    </nav>
+
+    <div class="hero__content">
+      <div class="hero__num">Project 02 / 2023</div>
+      <h1 class="hero__title">VOTER</h1>
+      <p class="hero__tagline">自走型無人投票所 — Vote, on the way home.</p>
+    </div>
+  </section>
+
+  <!-- ========== OPENING STATEMENT ========== -->
+  <section class="statement reveal">
+    <span class="statement__eyebrow">Concept</span>
+    <p class="statement__text">
+      「投票所に行く」を、<br>「投票所が来る」へ。
+    </p>
+    <p class="statement__sub">A mobile, unmanned polling station — bringing democracy to where people already are.</p>
+  </section>
+
+  <!-- ========== FULLBLEED — TITLE SPREAD ========== -->
+  <div class="fullbleed reveal reveal-img">
+    <img src="images/voter-spread.png" alt="VOTER — title spread" loading="lazy" decoding="async" />
+  </div>
+  <div class="fullbleed__caption reveal">FIG.01 — VOTER, AT THE STATION.</div>
+
+  <!-- ========== PROBLEM STATEMENT ========== -->
+  <section class="statement reveal">
+    <span class="statement__eyebrow">Problem</span>
+    <p class="statement__text">
+      日本の投票率は、<br>長く低迷している。
+    </p>
+    <p class="statement__sub">特に20〜30代の若年層で、国政選挙の投票率が顕著に低い。<br>投票の「仕方」そのものを問い直す時期に来ている。</p>
+  </section>
+
+  <!-- ========== STAT HERO (count-up) ========== -->
+  <section class="stat-hero reveal">
+    <div class="stat-hero__label">Insight — 意識調査より</div>
+    <div class="stat-hero__value"><span data-count="30.5" data-decimals="1">0.0</span><sup>%</sup></div>
+    <p class="stat-hero__desc">
+      「駅やショッピングセンター、コンビニなどで投票できたら、投票に行く可能性が高くなる」<br>
+      ― 第49回衆議院選挙意識調査で最も多かった回答。
+    </p>
+    <div class="stat-hero__source">Source — 明るい選挙推進協会</div>
+  </section>
+
+  <!-- ========== KEY STATEMENT ========== -->
+  <section class="statement reveal">
+    <p class="statement__text">
+      場所が、<br>鍵を握る。
+    </p>
+    <p class="statement__sub">人々が普段足を運ぶ場所に、投票機会を届ける。</p>
+  </section>
+
+  <!-- ========== SKETCH ========== -->
+  <section class="section reveal">
+    <span class="section__label">Form Study</span>
+    <h2 class="section__head">Urban and<br>Cosmic Box.</h2>
+    <p class="body-text" style="max-width: 620px;">街並みに馴染みながら、近未来的な存在感を持つフォルム。開閉機構と乗降のスケール感を繰り返し検証した。</p>
+    <div class="fullbleed reveal reveal-img" style="max-width: 1100px; margin: 48px auto 0;">
+      <img src="images/voter-sketch.png" alt="VOTER — sketch & form study" loading="lazy" decoding="async" />
+    </div>
+    <dl class="credit reveal" style="margin-top: 56px; max-width: 780px; margin-left: auto; margin-right: auto;">
+      <div><dt>Length</dt><dd>4,900 mm</dd></div>
+      <div><dt>Width</dt><dd>2,400 mm</dd></div>
+      <div><dt>Height</dt><dd>3,200 mm</dd></div>
+    </dl>
+  </section>
+
+  <!-- ========== 360° TURNTABLE ========== -->
+  <section class="turntable" id="turntable" aria-label="VOTER 360° view">
+    <div class="turntable__stage">
+      <div class="turntable__head">
+        <span class="turntable__label">360° View</span>
+        <h2 class="turntable__title">Take a closer look.</h2>
+      </div>
+
+      <div class="turntable__img-wrap">
+        <img class="turntable__img"
+          alt="VOTER — 360° rotation"
+          data-turntable
+          data-frames="36"
+          data-prefix="images/voter-turntable-"
+          data-digits="4"
+          data-ext=".png" loading="lazy" decoding="async" />
+      </div>
+
+      <div class="turntable__progress" aria-hidden="true"><span class="turntable__progress-bar"></span></div>
+      <div class="turntable__hint">↓ Scroll to rotate</div>
+    </div>
+  </section>
+
+  <!-- ========== PROCESS STATEMENT ========== -->
+  <section class="statement reveal">
+    <span class="statement__eyebrow">How to Vote</span>
+    <p class="statement__text">
+      最短1分、<br>4ステップで完了。
+    </p>
+  </section>
+
+  <!-- ========== STEPS ========== -->
+  <section class="section reveal" style="padding-top: 0;">
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step__img"><img src="images/voter-step-1.png" alt="Step 1 — Find" loading="lazy" decoding="async" /></div>
+        <div class="step__num">01 — Find</div>
+        <div class="step__title">Voter を見つける</div>
+      </div>
+      <div class="step reveal">
+        <div class="step__img"><img src="images/voter-step-2.png" alt="Step 2 — Approach" loading="lazy" decoding="async" /></div>
+        <div class="step__num">02 — Approach</div>
+        <div class="step__title">Voter へ向かう</div>
+      </div>
+      <div class="step reveal">
+        <div class="step__img"><img src="images/voter-step-3.png" alt="Step 3 — Vote" loading="lazy" decoding="async" /></div>
+        <div class="step__num">03 — Vote</div>
+        <div class="step__title">画面の指示で投票</div>
+      </div>
+      <div class="step reveal">
+        <div class="step__img"><img src="images/voter-step-4.png" alt="Step 4 — Done" loading="lazy" decoding="async" /></div>
+        <div class="step__num">04 — Done</div>
+        <div class="step__title">完了</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXTENSIBILITY STATEMENT ========== -->
+  <section class="statement reveal">
+    <span class="statement__eyebrow">Beyond Voting</span>
+    <p class="statement__text">
+      投票所だけでは、<br>もったいない。
+    </p>
+    <p class="statement__sub">選挙のない日々、VOTER は街のインフラとしてふるまう。</p>
+  </section>
+
+  <!-- ========== USE CASES (alternating image/text) ========== -->
+  <section class="section section--alt">
+    <div class="section__inner">
+
+      <div class="use-case reveal">
+        <div class="use-case__image reveal-img">
+          <img src="images/voter-usage-1.png" alt="Use Case 01 — Mobile Clinic" loading="lazy" decoding="async" />
+        </div>
+        <div>
+          <div class="use-case__num">Use Case 01</div>
+          <h3 class="use-case__title">モバイルクリニック</h3>
+          <p class="use-case__desc">病院のない過疎地域へ。遠隔医療の端末として、公衆衛生を底上げする。</p>
+        </div>
+      </div>
+
+      <div class="use-case use-case--reverse reveal">
+        <div class="use-case__image reveal-img">
+          <img src="images/voter-usage-2.png" alt="Use Case 02 — Advertising" loading="lazy" decoding="async" />
+        </div>
+        <div>
+          <div class="use-case__num">Use Case 02</div>
+          <h3 class="use-case__title">広告・宣伝車</h3>
+          <p class="use-case__desc">選挙期間外は広告媒体に。企業が借りることで、運営コストを支える。</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== CLOSING TAGLINE ========== -->
+  <section class="statement reveal" style="padding: clamp(96px, 20vh, 220px) 24px;">
+    <p class="statement__text" style="font-style: italic; color: var(--navy);">
+      To make elections easy,<br>right in your hand.
+    </p>
+  </section>
+
+  <!-- ========== VIDEO (full-bleed 16:9) ========== -->
+  <section class="fullbleed reveal" aria-label="VOTER — film">
+    <div class="video-hero">
+      <span class="video-hero__label">Film</span>
+      <video
+        class="video-hero__media"
+        data-video-hero
+        autoplay muted loop playsinline
+        preload="metadata"
+        poster="images/voter-1.png">
+        <source src="images/voter-film.mp4" type="video/mp4" />
+      </video>
+      <button class="video-hero__sound" data-video-sound type="button" aria-label="Toggle sound" aria-pressed="false">
+        <svg class="icon-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M11 5 6 9H2v6h4l5 4V5z"/>
+          <line x1="23" y1="9" x2="17" y2="15"/>
+          <line x1="17" y1="9" x2="23" y2="15"/>
+        </svg>
+        <svg class="icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M11 5 6 9H2v6h4l5 4V5z"/>
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+        </svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- ========== CREDIT ========== -->
+  <section class="section reveal" style="padding-top: 0;">
+    <dl class="credit" style="max-width: var(--max-w); margin: 0 auto;">
+      <div><dt>Year</dt><dd>2023</dd></div>
+      <div><dt>Category</dt><dd>Product Design<br>Mobility Design</dd></div>
+      <div><dt>Role</dt><dd>Concept<br>Sketch<br>3D Modeling<br>Rendering</dd></div>
+      <div><dt>Tools</dt><dd>Fusion 360<br>Blender</dd></div>
+    </dl>
+  </section>
+
+  <!-- ========== NEXT PROJECT ========== -->
+  <section class="next-project reveal">
+    <div class="next-project__inner">
+      <span class="next-project__label">Next project</span>
+      <a class="next-project__link" href="sierra.html">
+        <span class="next-project__title">SIERRA</span>
+        <span class="next-project__arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer__name">Kanta Yamamoto</div>
+    <div class="footer__meta">Product Designer · Portfolio 2025</div>
+    <nav class="footer__nav">
+      <a href="index.html">Home</a>
+      <a href="aima.html">aima</a>
+      <a href="sierra.html">SIERRA</a>
+      <a href="echoshield.html">EchoShield</a>
+      <a href="modoshell.html">ModoShell</a>
+      <a href="stomaid.html">STOMAid</a>
+      <a href="nyorai.html">機慧如来</a>
+      <a href="other-works.html">Other Works</a>
+    </nav>
+  </footer>
+
+  <!-- ========== SCROLL REVEAL + COUNT-UP ========== -->
+  <script>
+    (function () {
+      var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // If user prefers reduced motion: reveal everything immediately, no count-up.
+      if (prefersReduced) {
+        document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('reveal--in'); });
+        document.querySelectorAll('[data-count]').forEach(function (el) {
+          var decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+          var target = parseFloat(el.getAttribute('data-count'));
+          el.textContent = target.toFixed(decimals);
+        });
+        return;
+      }
+
+      // Reveal observer
+      var revealIO = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('reveal--in');
+            revealIO.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+
+      document.querySelectorAll('.reveal').forEach(function (el) { revealIO.observe(el); });
+
+      // Count-up
+      function countUp(el) {
+        var target = parseFloat(el.getAttribute('data-count'));
+        var decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+        var duration = 1800;
+        var start = null;
+        function frame(ts) {
+          if (start === null) start = ts;
+          var p = Math.min((ts - start) / duration, 1);
+          // easeOutCubic
+          var eased = 1 - Math.pow(1 - p, 3);
+          var value = target * eased;
+          el.textContent = value.toFixed(decimals);
+          if (p < 1) requestAnimationFrame(frame);
+          else el.textContent = target.toFixed(decimals);
+        }
+        requestAnimationFrame(frame);
+      }
+
+      var countIO = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            countUp(entry.target);
+            countIO.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.5 });
+
+      document.querySelectorAll('[data-count]').forEach(function (el) { countIO.observe(el); });
+    })();
+
+    // ===== VIDEO HERO — pause when off-screen + graceful fallback =====
+    (function () {
+      var videos = document.querySelectorAll('[data-video-hero]');
+      videos.forEach(function (video) {
+        var stage = video.closest('.video-hero');
+
+        // Sound toggle
+        var soundBtn = stage ? stage.querySelector('[data-video-sound]') : null;
+        if (soundBtn) {
+          soundBtn.addEventListener('click', function () {
+            video.muted = !video.muted;
+            soundBtn.setAttribute('aria-pressed', String(!video.muted));
+            // If unmuted, ensure the video is actually playing
+            if (!video.muted) {
+              var p = video.play();
+              if (p && typeof p.catch === 'function') p.catch(function () {});
+            }
+          });
+        }
+
+        // Fallback if the source file is missing or fails to decode.
+        function showFallback() {
+          if (!stage) return;
+          if (stage.querySelector('.video-hero__fallback')) return;
+          var fb = document.createElement('div');
+          fb.className = 'video-hero__fallback';
+          fb.innerHTML =
+            '<div>' +
+              '<strong>Film — coming soon</strong>' +
+              '\u52d5\u753b\u30d5\u30a1\u30a4\u30eb\u3092 <code>images/voter-film.mp4</code> \u306b\u4fdd\u5b58\u3059\u308b\u3068\u3053\u3053\u306b\u8868\u793a\u3055\u308c\u307e\u3059\u3002' +
+            '</div>';
+          stage.appendChild(fb);
+        }
+
+        video.addEventListener('error', showFallback);
+        var src = video.querySelector('source');
+        if (src) src.addEventListener('error', showFallback);
+
+        // If the video doesn't begin loading at all within 2.5s, assume missing
+        var loadGuard = setTimeout(function () {
+          if (video.readyState === 0) showFallback();
+        }, 2500);
+        video.addEventListener('loadedmetadata', function () { clearTimeout(loadGuard); });
+
+        // Pause when scrolled off-screen — saves battery / CPU
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var p = video.play();
+              if (p && typeof p.catch === 'function') p.catch(function () {});
+            } else {
+              video.pause();
+            }
+          });
+        }, { threshold: 0.2 });
+        io.observe(video);
+      });
+    })();
+
+    // ===== 360° TURNTABLE SCRUBBER =====
+    (function () {
+      var targets = document.querySelectorAll('[data-turntable]');
+      if (!targets.length) return;
+
+      targets.forEach(function (img) {
+        var section = img.closest('.turntable');
+        var bar = section ? section.querySelector('.turntable__progress-bar') : null;
+        var stage = section ? section.querySelector('.turntable__stage') : null;
+
+        var frames   = parseInt(img.getAttribute('data-frames'), 10) || 36;
+        var prefix   = img.getAttribute('data-prefix') || '';
+        var digits   = parseInt(img.getAttribute('data-digits') || '2', 10);
+        var ext      = img.getAttribute('data-ext') || '.png';
+
+        function pad(n, d) { var s = String(n); while (s.length < d) s = '0' + s; return s; }
+        function url(i) { return prefix + pad(i, digits) + ext; }
+
+        // Probe: does the first frame exist? If not, show a friendly fallback.
+        var probe = new Image();
+        probe.onload = init;
+        probe.onerror = showFallback;
+        probe.src = url(1);
+
+        function showFallback() {
+          if (!stage) return;
+          var wrap = section.querySelector('.turntable__img-wrap');
+          if (wrap) {
+            wrap.innerHTML =
+              '<div class="turntable__fallback">' +
+                '<strong>360° turntable — 準備中</strong>' +
+                '36枚のPNGをレンダリングして <code>images/voter-turntable-0001.png</code> から <code>voter-turntable-0036.png</code> に保存するとここが有効化されます。' +
+              '</div>';
+          }
+          // collapse the scroll room so it doesn't leave empty space
+          section.style.minHeight = 'auto';
+          var hint = section.querySelector('.turntable__hint');
+          var prog = section.querySelector('.turntable__progress');
+          if (hint) hint.style.display = 'none';
+          if (prog) prog.style.display = 'none';
+        }
+
+        function init() {
+          // Preload the rest
+          var loaded = new Array(frames);
+          loaded[0] = probe;
+          for (var i = 2; i <= frames; i++) {
+            (function (idx) {
+              var im = new Image();
+              im.src = url(idx);
+              loaded[idx - 1] = im;
+            })(i);
+          }
+
+          img.src = url(1);
+          var current = 0;
+
+          function onScroll() {
+            var rect = section.getBoundingClientRect();
+            var total = rect.height - window.innerHeight;
+            var scrolled = Math.max(0, Math.min(-rect.top, total));
+            var progress = total > 0 ? scrolled / total : 0;
+            var frame = Math.max(0, Math.min(frames - 1, Math.round(progress * (frames - 1))));
+            if (frame !== current) {
+              current = frame;
+              img.src = url(frame + 1);
+            }
+            if (bar) bar.style.width = (progress * 100) + '%';
+          }
+
+          // rAF-throttled scroll handler
+          var ticking = false;
+          window.addEventListener('scroll', function () {
+            if (!ticking) {
+              requestAnimationFrame(function () { onScroll(); ticking = false; });
+              ticking = true;
+            }
+          }, { passive: true });
+
+          window.addEventListener('resize', onScroll);
+          onScroll();
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Build / dependency outputs (in case you ever add build steps)
+node_modules/
+dist/
+build/
+.cache/
+.parcel-cache/
+
+# Environment / secrets
+.env
+.env.*
+
+# Source materials & scratch — these shouldn't ship to the public host.
+# (Uncomment if you keep a local copy of the original PDF / working files
+#  in this folder and don't want them pushed to GitHub or your host.)
+*.pdf
+# /raw/
+# /_workfiles/
